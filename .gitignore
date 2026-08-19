@@ -1,0 +1,59 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+
+# Test, type-checker, and notebook caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+*~
+
+# Slurm and runtime logs
+logs/
+*.out
+*.err
+slurm-*.out
+
+# Large preprocessed data and temporary files
+Data_preprocess/Outputs/
+*.part
+*.part_*
+*.tmp
+
+# Generated numerical results and figures
+Detection/Outputs/
+Detection/Figures/
+Detection/LENS/Outputs/
+Detection/LENS/Figures/
+MCA/Robustness/
+MCA/Figures/
+Circulation/Figures/
+Circulation/LENS/Outputs/
+Circulation/LENS/Figures/
+Circulation/RandomDeclusteredOnsetComposites/Outputs/
+Circulation/RandomDeclusteredOnsetComposites/Figures/
+Circulation/RandomDeclusteredOnsetComposites/SamplingDiagnostics/Outputs/
+Circulation/RandomDeclusteredOnsetComposites/SamplingDiagnostics/Figures/
+NP_to_CONUS_OnsetProbability/Outputs/
+NP_to_CONUS_OnsetProbability/Figures/
+ZonalWavenumber/Figures/
+
+# Generated files that may be written directly into analysis directories
+*.nc
+*.nc4
+*.npz
+*.png
+*.pdf
+*.svg
+

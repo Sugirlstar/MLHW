@@ -1,0 +1,12 @@
+numpy>=2.2,<3
+pandas>=2.2,<3
+xarray>=2025.1
+scipy>=1.15,<2
+scikit-learn>=1.8,<2
+matplotlib>=3.10,<4
+cartopy>=0.24,<1
+regionmask>=0.13,<1
+netCDF4>=1.7,<2
+cftime>=1.6,<2
+h5py>=3.14,<4
+
